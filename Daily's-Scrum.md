@@ -1,6 +1,5 @@
 # Daily del 22 de abril de 2024
 
-Florencia Noel Carrillo editó esta página hace 2 semanas · 2 revisiones
 
 **Resumen**
 
