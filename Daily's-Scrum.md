@@ -2,10 +2,10 @@
 
 Florencia Noel Carrillo editó esta página hace 2 semanas · 2 revisiones
 
-## Resumen
+Resumen
 Se realizó una meet planning el 22/4/2024. En el día de la fecha se agregaron las issues del Proyecto y se evacuaron algunas dudas sobre el Proyecto Base. Se establece la nueva versión.
 
-## Detalles
+Detalles
 - **Fecha:** 22/4/2024
 - **Integrantes:**
   - José Emiliano Arce
