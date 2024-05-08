@@ -28,10 +28,6 @@ Se realizó una meet planning el 22/4/2024. En el día de la fecha se agregaron 
     - Rol: Desarrollador
 
 
-# Daily del 06 de mayo de 2024
-
-
-**Resumen**
 
 
 # Daily del 07 de mayo de 2024
