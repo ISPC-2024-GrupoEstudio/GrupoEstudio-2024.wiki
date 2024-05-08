@@ -9,30 +9,56 @@ Se realizó una meet planning el 22/4/2024. En el día de la fecha se agregaron 
 - **Fecha:** 22/4/2024
 - **Integrantes:**
   - José Emiliano Arce
-    - GitHub: emiliano1191
     - Rol: Desarrollador
   - Florencia Castelucci
-    - GitHub: FlorCastelucci
     - Rol: Scrum master
   - Romina Belén Andrade
-    - GitHub: Romina-Andrade
     - Rol: Desarrollador
   - Florencia Noel Carrillo
-    - GitHub: FlorenciaCarrillo
     - Rol: Desarrollador
   - Marcos Córdoba
-    - GitHub: Markitohh
     - Rol: Desarrollador
   - Valentina Balladares
-    - GitHub: valenblls18
     - Rol: Desarrollador
   - Emir Alejandro Sam Sam
-    - GitHub: emir-argcoder
     - Rol: Desarrollador
   - Maximiliano Verón
-    - GitHub: MaxiGithub11
     - Rol: Desarrollador
   - Valentina Angeletti
-    - GitHub: ValeAngeletti
     - Rol: Desarrollador
 
+
+# Daily del 06 de mayo de 2024
+
+
+**Resumen**
+
+
+# Daily del 07 de mayo de 2024
+
+
+**Resumen**
+
+Se realizó una meet planning el 07/05/2024. En el día de la fecha se hizo ensayo y establecieron acuerdos respecto a la estructuración del proyecto con Angular. Se estima fecha aproximada para finalizar los componentes del front para el jueves 09/05.
+
+**Detalles**
+- **Fecha:** 07/05/2024
+- **Integrantes:**
+  - José Emiliano Arce
+    - Rol: Desarrollador
+  - Florencia Castelucci
+    - Rol: Scrum master
+  - Romina Belén Andrade
+    - Rol: Desarrollador
+  - Florencia Noel Carrillo
+    - Rol: Desarrollador
+  - Marcos Córdoba
+    - Rol: Desarrollador
+  - Valentina Balladares
+    - Rol: Desarrollador
+  - Emir Alejandro Sam Sam
+    - Rol: Desarrollador
+  - Maximiliano Verón
+    - Rol: Desarrollador
+  - Valentina Angeletti
+    - Rol: Desarrollador
