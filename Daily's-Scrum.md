@@ -58,3 +58,33 @@ Se realizó una meet planning el 07/05/2024. En el día de la fecha se hizo ensa
     - Rol: Desarrollador
   - Valentina Angeletti
     - Rol: Desarrollador
+
+# Daily del 10 de mayo de 2024
+
+**Resumen**
+
+En esta daily nos enfocamos en corregir detalles de las cosas de frontend que ya se encontraban subidas, hablamos de la estructura del backend, poniendo a un responsable de subir la estructura de carpetas, y sacamos dudas de algunas funcionalidades de las mismas.
+
+---
+
+**Detalles**
+- **Fecha:** 10/5/2024
+- **Integrantes:**
+  - José Emiliano Arce
+    - Rol: Desarrollador
+  - Florencia Castelucci
+    - Rol: Scrum master
+  - Romina Belén Andrade
+    - Rol: Desarrollador
+  - Florencia Noel Carrillo
+    - Rol: Desarrollador
+  - Marcos Córdoba
+    - Rol: Desarrollador
+  - Valentina Balladares
+    - Rol: Desarrollador
+  - Emir Alejandro Sam Sam
+    - Rol: Desarrollador
+  - Maximiliano Verón
+    - Rol: Desarrollador
+  - Valentina Angeletti
+    - Rol: Desarrollador
