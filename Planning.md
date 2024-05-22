@@ -124,4 +124,45 @@ Se llevaron a cabo las siguientes acciones:
 
 - **Asignación de tareas:** Se asignaron las tareas correspondientes a cada miembro del equipo, detallando quién sería responsable de qué parte del proyecto.
 
+# Meet Planning - 22/05/2024
+
+## Resumen
+----
+
+## Detalles
+
+**Fecha:** 18/4/2024
+
+**Integrantes:**
+- **José Emiliano Arce**  
+  Rol: Desarrollador
+
+- **Florencia Castelucci**  
+  Rol: Scrum master
+
+- **Romina Belén Andrade**  
+  Rol: Desarrollador
+
+- **Florencia Noel Carrillo**  
+  Rol: Desarrollador
+
+- **Marcos Córdoba**  
+  Rol: Desarrollador
+
+- **Valentina Balladares**  
+  Rol: Desarrollador
+
+- **Emir Alejandro Sam Sam**  
+  Rol: Desarrollador
+
+- **Maximiliano Verón**  
+  Rol: Desarrollador
+
+- **Valentina Angeletti**  
+  Rol: Desarrollador
+
+## Discusión
+Durante la reunión se discutió lo siguiente:
+
+- ------
 
