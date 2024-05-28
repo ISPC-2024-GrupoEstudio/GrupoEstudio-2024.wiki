@@ -127,7 +127,10 @@ Se llevaron a cabo las siguientes acciones:
 # Meet Planning - 22/05/2024
 
 ## Resumen
-----
+
+Durante la reunión se revisaron las correcciones del sprint 1, se analizaron las necesidades para el sprint 2 y se discutieron nuevas funcionalidades y dudas relacionadas. Se crearon issues y se asignaron tareas a los integrantes del equipo.
+
+
 
 ## Detalles
 
@@ -164,5 +167,7 @@ Se llevaron a cabo las siguientes acciones:
 ## Discusión
 Durante la reunión se discutió lo siguiente:
 
-- ------
+* Estuvimos revisando las correcciones del sprint 1 para identificar qué hacía falta corregir y crear issues al respecto.
+* Analizamos el enunciado del sprint 2 para poder crear las issues correspondientes en el tablero de project y asignarlas a los integrantes del equipo.
+* Hablamos también de algunas de las nuevas funcionalidades requeridas para esta instancia y aclaramos algunas dudas relacionadas.
 
