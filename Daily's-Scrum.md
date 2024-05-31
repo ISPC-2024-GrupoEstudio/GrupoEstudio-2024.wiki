@@ -88,3 +88,33 @@ En esta daily nos enfocamos en corregir detalles de las cosas de frontend que ya
     - Rol: Desarrollador
   - Valentina Angeletti
     - Rol: Desarrollador
+
+# Daily del 29 de mayo de 2024
+
+
+**Resumen**
+
+En esta dayli nos conectamos para ver como íbamos en cuanto a actividades por realizar, nos encontramos en que muchos estaban trabados en cuanto a lo que se le tocó no pudiendo finalizar ninguna issue del sprint 2 hasta la fecha, quedamos en hacer otra el día de mañana para esclarecer las dudas y poder avanzar.
+
+**Detalles**
+- **Fecha:** 22/4/2024
+- **Integrantes:**
+  - José Emiliano Arce
+    - Rol: Desarrollador
+  - Florencia Castelucci
+    - Rol: Scrum master
+  - Romina Belén Andrade
+    - Rol: Desarrollador
+  - Florencia Noel Carrillo
+    - Rol: Desarrollador
+  - Marcos Córdoba
+    - Rol: Desarrollador
+  - Valentina Balladares
+    - Rol: Desarrollador
+  - Emir Alejandro Sam Sam
+    - Rol: Desarrollador
+  - Maximiliano Verón
+    - Rol: Desarrollador
+  - Valentina Angeletti
+    - Rol: Desarrollador
+
