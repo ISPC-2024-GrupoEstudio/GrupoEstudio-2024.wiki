@@ -19,8 +19,11 @@
 7. **Emir Alejandro Sam Sam**  
    GitHub: [emir-argcoder](https://github.com/emir-argcoder) - Desarrollador
 
-8. **Maximiliano Verón**  
+8. **Maximiliano Verón (No participa más)**  
    GitHub: [MaxiGithub11](https://github.com/MaxiGithub11) - Desarrollador
 
 9. **Valentina Angeletti**  
    GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
+
+
+El participante Maximiliano Verón se dio de baja de nuestro grupos al tener problemas con la institución y le dijeran que no puede seguir cursando...
