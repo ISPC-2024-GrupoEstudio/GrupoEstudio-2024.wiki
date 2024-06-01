@@ -113,8 +113,6 @@ En esta dayli nos conectamos para ver como íbamos en cuanto a actividades por r
     - Rol: Desarrollador
   - Emir Alejandro Sam Sam
     - Rol: Desarrollador
-  - Maximiliano Verón
-    - Rol: Desarrollador
   - Valentina Angeletti
     - Rol: Desarrollador
 
