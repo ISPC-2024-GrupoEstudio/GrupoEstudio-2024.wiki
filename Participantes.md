@@ -1,17 +1,21 @@
 
-2. **Florencia Castelucci**  
+1. **Florencia Castelucci**  
    GitHub: [FlorCastelucci](https://github.com/FlorCastelucci) - Scrum master
 
 
-4. **Florencia Noel Carrillo**  
+2. **Milena Nicole Gimenez**  
+   GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
+
+
+3. **Florencia Noel Carrillo**  
    GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo) - Desarrollador
 
 
-6. **Valentina Balladares**  
+4. **Valentina Balladares**  
    GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
 
 
-9. **Valentina Angeletti**  
+5. **Valentina Angeletti**  
    GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
 
 
