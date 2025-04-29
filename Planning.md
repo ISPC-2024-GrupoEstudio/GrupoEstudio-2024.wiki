@@ -223,3 +223,57 @@ Durante la reunión se discutió lo siguiente:
 - **Reorganización del flujo de trabajo:** Para mejorar la eficiencia y distribución de tareas entre los integrantes.
 - **Inicio de documentación:** Técnicamente se comenzó a documentar estructura, roles, endpoints y funcionalidades clave de ambos proyectos.
 
+# Meet Planning - 22/4/2025
+
+## Resumen  
+Se realizó una meet planning el 22/4/2025 para dar inicio al Sprint 1. Durante la reunión se plantearon las tareas e historias de usuario correspondientes al sprint, se asignaron issues entre los miembros del equipo y se establecieron fechas límite para completar ciertos objetivos. También se resolvieron dudas específicas sobre implementaciones puntuales y se avanzó con la documentación técnica. Finalmente, se creó el milestone correspondiente a este sprint en GitHub para organizar las tareas y realizar un seguimiento del progreso.
+
+## Detalles
+
+**Fecha:** 22/4/2025
+
+**Integrantes:**
+
+- **Florencia Castelucci**  
+  GitHub: [FlorCastelucci](https://github.com/FlorCastelucci)  
+  Rol: Scrum master
+
+- **Florencia Noel Carrillo**  
+  GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo)  
+  Rol: Desarrollador
+
+- **Valentina Balladares**  
+  GitHub: [valenblls18](https://github.com/valenblls18)  
+  Rol: Desarrollador
+
+- **Valentina Angeletti**  
+  GitHub: [ValeAngeletti](https://github.com/ValeAngeletti)  
+  Rol: Desarrollador
+
+- **Milena Nicole Gimenez**  
+  GitHub: [MilenaGimenez](https://github.com/MilenaGimenez)  
+  Rol: Desarrollador
+
+## Discusión  
+
+Durante la reunión se discutió lo siguiente:
+
+- **Historias de Usuario:** Se definieron las historias de usuario que serán abordadas en el Sprint 1.
+  
+- **Asignación de Issues:** Cada integrante se asignó issues correspondientes a funcionalidades específicas de los proyectos.
+
+- **Fechas Límite:** Se establecieron fechas límite parciales para asegurar el avance progresivo durante el sprint.
+
+- **Resolución de Dudas:** Se resolvieron inquietudes sobre cómo abordar ciertas tareas técnicas.
+
+- **Documentación Técnica:** Se completaron secciones pendientes de la documentación técnica y funcional.
+
+- **Milestone:** Se creó el milestone específico del Sprint 1 en GitHub para organizar y visualizar el avance.
+
+## Acciones
+
+- **Definición y asignación de tareas:** Basadas en las historias de usuario para el Sprint 1.
+- **Establecimiento de fechas clave:** Para completar issues y avanzar de forma ordenada.
+- **Resolución técnica en equipo:** Aclaración de dudas técnicas surgidas durante la reunión.
+- **Avance en documentación:** Complementación de la documentación estructural y funcional.
+- **Creación de milestone:** Se creó y configuró el milestone en GitHub para Sprint 1.
