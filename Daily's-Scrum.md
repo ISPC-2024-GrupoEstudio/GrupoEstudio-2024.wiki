@@ -116,3 +116,26 @@ En esta dayli nos conectamos para ver como íbamos en cuanto a actividades por r
   - Valentina Angeletti
     - Rol: Desarrollador
 
+# Daily del 3 de mayo de 2025
+
+**Resumen**
+
+Hoy nos juntamos para terminar de organizar el tablero y dejar todo más claro. Hicimos lo siguiente:
+
+Terminamos de definir y documentar varias issues.
+
+Agregamos algunas tareas nuevas que surgieron durante el sprint.
+
+Asignamos las issues que todavía estaban sin responsable, así cada uno ya tiene bien claro qué le toca.
+
+Presentamos las primeras issues que ya estaban terminadas para poder pasarlas a developer.
+
+**Detalles**
+- **Fecha:** 03/5/2025
+- **Integrantes:**
+  - Florencia Castelucci
+    - Rol: Scrum master
+  - Florencia Noel Carrillo
+    - Rol: Desarrollador
+  - Valentina Angeletti
+    - Rol: Desarrollador
