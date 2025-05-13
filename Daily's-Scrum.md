@@ -149,7 +149,7 @@ Presentamos las primeras issues que ya estaban terminadas para poder pasarlas a 
 ## **Resumen del día**:
 Hoy en nuestra daily, se discutieron los puntos clave relacionados con el Sprint 0 y el progreso del proyecto. A continuación, se detallan los temas tratados:
 
-### **Temas discutidos**:
+**Temas discutidos**:
 1. **Correcciones del Sprint 0**:
    - La profesora revisó y comentó sobre las correcciones necesarias del Sprint 0. Se discutieron los puntos de mejora y cómo implementarlos en la próxima fase.
 
@@ -165,7 +165,7 @@ Hoy en nuestra daily, se discutieron los puntos clave relacionados con el Sprint
 5. **Planilla de Testing**:
    - Se terminó de elaborar la **planilla de testing**, la cual contiene todos los procedimientos de pruebas a realizar, los casos de prueba y los resultados esperados. Este documento es esencial para garantizar que todas las funcionalidades sean verificadas de manera eficiente.
 
-## **Próximas acciones**:
+**Próximas acciones**:
 - **Ejecutar las correcciones** sugeridas por la profesora para mejorar el Sprint 0.
 - **Completar las tareas de las TKS** añadidas al tablero.
 - **Realizar pruebas QA** según la planilla de testing y actualizarlas en el tablero de QA.
