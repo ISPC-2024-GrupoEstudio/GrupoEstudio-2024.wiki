@@ -146,7 +146,7 @@ Presentamos las primeras issues que ya estaban terminadas para poder pasarlas a 
 
 # Daily - 13 de mayo de 2025
 
-## **Resumen del día**:
+**Resumen del día**:
 Hoy en nuestra daily, se discutieron los puntos clave relacionados con el Sprint 0 y el progreso del proyecto. A continuación, se detallan los temas tratados:
 
 **Temas discutidos**:
