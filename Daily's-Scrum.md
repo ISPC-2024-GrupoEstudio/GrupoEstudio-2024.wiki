@@ -141,3 +141,44 @@ Presentamos las primeras issues que ya estaban terminadas para poder pasarlas a 
     - Rol: Desarrollador
   - Milena Nicole Gimenez
     - Rol :  Desarrollador
+
+
+
+# Daily - 13 de mayo de 2025
+
+## **Resumen del día**:
+Hoy en nuestra daily, se discutieron los puntos clave relacionados con el Sprint 0 y el progreso del proyecto. A continuación, se detallan los temas tratados:
+
+### **Temas discutidos**:
+1. **Correcciones del Sprint 0**:
+   - La profesora revisó y comentó sobre las correcciones necesarias del Sprint 0. Se discutieron los puntos de mejora y cómo implementarlos en la próxima fase.
+
+2. **Tareas planteadas**:
+   - Se definieron algunas tareas que deben ser ejecutadas en los siguientes días. Estas tareas surgieron a partir de las correcciones hechas en el Sprint 0 y se establecieron prioridades para su ejecución.
+
+3. **Nuevas TKS en el tablero**:
+   - Después de la discusión de tareas, se añadieron nuevas **TKS** (Tareas clave) al tablero. Estas nuevas tareas son cruciales para avanzar en el desarrollo y asegurar que todos los puntos de mejora sean atendidos.
+
+4. **Tablero de Testing (QA)**:
+   - Se creó el **tablero de Testing QA** para organizar y dar seguimiento a todas las pruebas de calidad que se deben realizar en el proyecto. Este tablero permitirá gestionar los tests, detectar errores y seguir el flujo de la QA.
+
+5. **Planilla de Testing**:
+   - Se terminó de elaborar la **planilla de testing**, la cual contiene todos los procedimientos de pruebas a realizar, los casos de prueba y los resultados esperados. Este documento es esencial para garantizar que todas las funcionalidades sean verificadas de manera eficiente.
+
+## **Próximas acciones**:
+- **Ejecutar las correcciones** sugeridas por la profesora para mejorar el Sprint 0.
+- **Completar las tareas de las TKS** añadidas al tablero.
+- **Realizar pruebas QA** según la planilla de testing y actualizarlas en el tablero de QA.
+- **Hacer seguimiento** a las tareas de desarrollo y pruebas para asegurar que todo esté alineado con los requisitos del proyecto.
+
+**Detalles**
+- **Fecha:** 13/5/2025
+- **Integrantes:**
+  - Florencia Castelucci
+    - Rol: Scrum master
+  - Florencia Noel Carrillo
+    - Rol: Desarrollador
+  - Valentina Angeletti
+    - Rol: Desarrollador
+  - Milena Nicole Gimenez
+    - Rol :  Desarrollador
