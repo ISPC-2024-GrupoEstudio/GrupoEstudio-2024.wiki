@@ -139,3 +139,5 @@ Presentamos las primeras issues que ya estaban terminadas para poder pasarlas a 
     - Rol: Desarrollador
   - Valentina Angeletti
     - Rol: Desarrollador
+  - Milena Nicole Gimenez
+    - Rol :  Desarrollador
