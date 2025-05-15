@@ -98,19 +98,58 @@ Rol: Desarrollador
 - Para la próxima, el que no cumple el plazo de issues se delega a otra persona automáticamente.
 - Planificar mejor los tiempos de las tareas y el orden de las mismas, otorgando fechas de finalización de las tareas principales o "bloqueantes" que respeten el tiempo que necesitan las siguientes tareas a realizar.
 
+
+
+
+# 🌀 Retrospectiva de SPRINT 1 (mejoras) - 15/5/2025
+
+---
+
+## ✅ ¿Qué salió bien?  
+**¿Qué debemos seguir haciendo? ¿Qué debemos celebrar? ¿Dónde avanzamos?**
+
+- Hubo buena comunicación en el equipo.
+- A pesar de ser pocas personas, supimos dividirnos bien las tareas para cumplir con los objetivos en tiempo y forma.
+- El código fue claro y mantenible, lo que facilitó el trabajo en equipo sin conflictos.
+- Se respetaron los plazos de entrega.
+- Buena coordinación general entre integrantes.
+- Fluidez en la comunicación y respuesta rápida ante problemas o dudas.
+- Apoyo constante entre compañeras durante el proceso de desarrollo.
+
+---
+
+## ⚠️ ¿Qué salió mal?  
+**¿Dónde tuvimos problemas? ¿Qué fue frustrante para nosotros o para los demás? ¿Qué nos detuvo?**
+
+- Quedaron tareas pendientes en el backlog sin completar.
+- Hubo dificultades en la gestión del orden de tickets dependientes entre sí.
+- Tuvimos complicaciones al integrar Mercado Pago, lo cual consumió tiempo valioso que se podría haber dedicado a otras mejoras.
+
+---
+
+## 💡 ¿Qué ideas tenemos para el futuro?  
+**¿Dónde vemos oportunidades para mejorar? ¿Qué tiene potencial sin explotar?**
+
+- Organizar mejor los tiempos de ejecución para evitar dejar tareas sin hacer del backlog.
+- Si una tarea técnica nos bloquea por mucho tiempo, seguir avanzando con otras y luego volver a buscar una solución en equipo.
+- Evitar el trabajo en paralelo sobre elementos que puedan solaparse o generar conflictos.
+
+---
+
+## 🧭 ¿Cómo debemos actuar a partir de ahora?  
+**¿Qué deberíamos cambiar o mantener? ¿Qué debería extenderse más allá de esta reunión?**
+
+- Gestionar los tiempos según la complejidad de cada tarea para asegurar que se complete el backlog.
+- Mantener el enfoque colaborativo, dividiendo las actividades entre todas y comunicando de inmediato cualquier impedimento para poder redistribuir.
+- Hacer más estimaciones grupales para dividir tareas grandes y asignar tiempos más precisos y realistas.
+![retroooosp](https://github.com/user-attachments/assets/20ac1837-c48f-43ea-95b9-e636181ac8c9)
+
+
 [Ver Mural](https://app.mural.co/t/florcastelucci5697/m/florcastelucci5697/1715573354031/c4b04f43673157042a4989ba0decb8caad7285ee?sender=u3f17bc081229f6501dde7766)
 Participantes:
 Florencia Castelucci
 Rol: Scrum master
-Romina Belén Andrade
-Rol: Desarrollador
 Florencia Noel Carrillo
-Rol: Desarrollador
-Marcos Córdoba
-Rol: Desarrollador
-Valentina Balladares
-Rol: Desarrollador
-Emir Alejandro Sam Sam
 Rol: Desarrollador
 Valentina Angeletti
 Rol: Desarrollador
